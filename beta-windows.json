@@ -1,10 +1,10 @@
 {
-    "version":  "0.0.0.2",
-    "build":  2,
-    "url":  "https://github.com/Tripointcity/tripoint-pc-samp-launcher/releases/download/v0.0.0.2/Tripoint-City-Setup.exe",
-    "zipUrl":  "https://github.com/Tripointcity/tripoint-pc-samp-launcher/releases/download/v0.0.0.2/Tripoint-City.zip",
-    "sha256":  "a48083b1ea3cb06b70724efcef544c97e002e8c3d767328a0e557cb5d6ae423c",
-    "zipSha256":  "21249b14759c582e64dff27276958176ade80bba0424ec5866e2a2e7c05e3d74",
-    "notes":  "Geser halaman di Pengaturan, installer lebih ringkas, ikon launcher",
+    "version":  "0.0.0.3",
+    "build":  3,
+    "url":  "https://github.com/Tripointcity/tripoint-pc-samp-launcher/releases/download/v0.0.0.3/Tripoint-City-Setup.exe",
+    "zipUrl":  "https://github.com/Tripointcity/tripoint-pc-samp-launcher/releases/download/v0.0.0.3/Tripoint-City.zip",
+    "sha256":  "4e900ee2e9168a2cff14afefadd6c5cec18e489657e99e794a1e6f007796f0cc",
+    "zipSha256":  "69e521ae92b73c9aee0650bda121afa7a843b27030d7826af9f33a577241f856",
+    "notes":  "Perbaikan update Android, progress unduhan, dialog update wajib, ikon dan nama app",
     "force":  true
 }
