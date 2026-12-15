@@ -1,10 +1,10 @@
 {
-    "version":  "0.0.0.1",
-    "build":  1,
-    "url":  "https://github.com/Tripointcity/tripoint-pc-samp-launcher/releases/download/v0.0.0.1/Tripoint-City-Setup.exe",
-    "zipUrl":  "https://github.com/Tripointcity/tripoint-pc-samp-launcher/releases/download/v0.0.0.1/Tripoint-City.zip",
-    "sha256":  "eb2e90ac15ec6c5c491286657c2a35a9156f60aecfde04f4a30b04de7087bc5d",
-    "zipSha256":  "825e24658a8ac22c4fa9588e04863711de75f947ba6b3036b9df025c3c4cce61",
-    "notes":  "Launcher Rust beta: unduhan lebih cepat, cek file lebih cepat, tampilan lebih mulus.",
+    "version":  "0.0.0.2",
+    "build":  2,
+    "url":  "https://github.com/Tripointcity/tripoint-pc-samp-launcher/releases/download/v0.0.0.2/Tripoint-City-Setup.exe",
+    "zipUrl":  "https://github.com/Tripointcity/tripoint-pc-samp-launcher/releases/download/v0.0.0.2/Tripoint-City.zip",
+    "sha256":  "a48083b1ea3cb06b70724efcef544c97e002e8c3d767328a0e557cb5d6ae423c",
+    "zipSha256":  "21249b14759c582e64dff27276958176ade80bba0424ec5866e2a2e7c05e3d74",
+    "notes":  "Geser halaman di Pengaturan, installer lebih ringkas, ikon launcher",
     "force":  true
 }
