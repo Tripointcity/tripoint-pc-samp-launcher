@@ -1,10 +1,10 @@
 {
-    "version":  "0.0.0.6",
-    "build":  6,
-    "url":  "https://github.com/Tripointcity/tripoint-pc-samp-launcher/releases/download/v0.0.0.6/Tripoint-City-Setup.exe",
-    "zipUrl":  "https://github.com/Tripointcity/tripoint-pc-samp-launcher/releases/download/v0.0.0.6/Tripoint-City.zip",
-    "sha256":  "fe13a47eb88c745e39e07c9fa17e5bc9bed9aa2b4fa833567f6b65095425234f",
-    "zipSha256":  "3adcb612a74d4d9eb1a5f5d25a1d24c9aa736762b6945e7409ae771bef105acc",
+    "version":  "0.0.0.7",
+    "build":  7,
+    "url":  "https://github.com/Tripointcity/tripoint-pc-samp-launcher/releases/download/v0.0.0.7/Tripoint-City-Setup.exe",
+    "zipUrl":  "https://github.com/Tripointcity/tripoint-pc-samp-launcher/releases/download/v0.0.0.7/Tripoint-City.zip",
+    "sha256":  "7ef4932b337aaa9f965eb2a3d84e4ff92c56f7a012d8fdcfc8e91aa17f8f64dd",
+    "zipSha256":  "e6b7f3ed4277b0083d777f5be58f3d64ee0bb4cbdf5d5b3c72c2c179b9cb60d1",
     "notes":  "Launcher update",
     "force":  true
 }
