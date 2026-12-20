@@ -1,10 +1,12 @@
 {
-    "version":  "0.0.0.8",
-    "build":  8,
-    "url":  "https://github.com/Tripointcity/tripoint-pc-samp-launcher/releases/download/v0.0.0.8/Tripoint-City-Setup.exe",
-    "zipUrl":  "https://github.com/Tripointcity/tripoint-pc-samp-launcher/releases/download/v0.0.0.8/Tripoint-City.zip",
-    "sha256":  "73b507af6f96c83d05ffdd01b2a4ceaeb23a5d583520c41c0b4ccb1cc13178e7",
-    "zipSha256":  "55b2489f440d921778c831591a5ded31d9a24e3c23aed9edaa4f2b97af89e8ce",
-    "notes":  "Launcher update",
-    "force":  true
+    "version":  "0.0.0.10",
+    "build":  10,
+    "url":  "https://github.com/Tripointcity/tripoint-pc-samp-launcher/releases/download/v0.0.0.10/Tripoint-City-Setup.exe",
+    "zipUrl":  "https://github.com/Tripointcity/tripoint-pc-samp-launcher/releases/download/v0.0.0.10/Tripoint-City.zip",
+    "sha256":  "4701a26d69a42bed55a216522a5b56ed3fa1d6fbdf5960791409daf3689587f4",
+    "zipSha256":  "fced7130093c1edb3470554abb899b989c218a4582c9d43f73a6b5c8b9120497",
+    "notes":  "Client Tripoint City menggantikan launcher: masuk, cek data, dan main dari satu aplikasi",
+    "force":  true,
+    "exeSha256":  "bf283d7ea78ed4f14757dfd973693a3e4433e00977a002fb834bb91843bd7593",
+    "exeSize":  18343424
 }
