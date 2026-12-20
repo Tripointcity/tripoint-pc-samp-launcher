@@ -1,8 +1,10 @@
 {
-    "version":  "0.0.1.181",
-    "build":  181,
-    "url":  "https://github.com/Tripointcity/tripoint-pc-samp-launcher/releases/download/pre-v0.0.1.181/Tripoint-City-Pre-Setup.exe",
-    "zipUrl":  "https://github.com/Tripointcity/tripoint-pc-samp-launcher/releases/download/pre-v0.0.1.181/Tripoint-City-Pre.zip",
-    "notes":  "Publish pre",
+    "version":  "0.0.1.188",
+    "build":  188,
+    "url":  "https://github.com/Tripointcity/tripoint-pc-samp-launcher/releases/download/pre-v0.0.1.188/Tripoint-City-Pre-Setup.exe",
+    "zipUrl":  "https://github.com/Tripointcity/tripoint-pc-samp-launcher/releases/download/pre-v0.0.1.188/Tripoint-City-Pre.zip",
+    "sha256":  "3301fb90ee6b037c73d0d20b329554b5d26daeca3ebf8e339dedd02dcde018e5",
+    "zipSha256":  "c7703e5c9d3d5d49a6155f791ad448bf490b1f804c8df3ec02cac7b9876bf7de",
+    "notes":  "Client Tripoint City: masuk, cek data, dan main dari satu aplikasi",
     "force":  true
 }
