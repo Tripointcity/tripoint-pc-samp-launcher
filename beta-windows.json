@@ -1,12 +1,12 @@
 {
-    "version":  "0.0.0.11",
-    "build":  11,
-    "url":  "https://github.com/Tripointcity/tripoint-pc-samp-launcher/releases/download/v0.0.0.11/Tripoint-City-Setup.exe",
-    "zipUrl":  "https://github.com/Tripointcity/tripoint-pc-samp-launcher/releases/download/v0.0.0.11/Tripoint-City.zip",
-    "sha256":  "b685381040624dbb7822a9fbdf4322ea3830d6e82d4163d1c21d7bf4a8c37366",
-    "zipSha256":  "01d72145f207135505b4ec510b8d88615cc9e6a71b72e838da91f9fccb005181",
-    "notes":  "Launcher baru: login Google, lupa sandi, pengaturan, bahasa, jendela bisa diperbesar",
+    "version":  "0.0.0.12",
+    "build":  12,
+    "url":  "https://github.com/Tripointcity/tripoint-pc-samp-launcher/releases/download/v0.0.0.12/Tripoint-City-Setup.exe",
+    "zipUrl":  "https://github.com/Tripointcity/tripoint-pc-samp-launcher/releases/download/v0.0.0.12/Tripoint-City.zip",
+    "sha256":  "d86fee9bc13766abe5abeeefa0893dd4e975bde550e7cbaf2917acf30334a3e1",
+    "zipSha256":  "c485e782a58485f35996ce4972345da240e2662b7bf4d737561ae83414d20e45",
+    "notes":  "Client update",
     "force":  true,
-    "exeSha256":  "3d5f7dc04c0b84d7f85c88388f6a4ed7dd5da09c0339381509ac6e0c9f0d9283",
-    "exeSize":  18323968
+    "exeSha256":  "c8c0a47e751d21528884fbd97213af5616dfdffa9d63dd99915b1a110c69ebf7",
+    "exeSize":  21425664
 }
