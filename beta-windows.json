@@ -1,13 +1,13 @@
 {
-    "version":  "0.0.0.13",
-    "build":  13,
-    "url":  "https://github.com/Tripointcity/tripoint-pc-samp-launcher/releases/download/v0.0.0.13/Tripoint-City-Setup.exe",
-    "zipUrl":  "https://github.com/Tripointcity/tripoint-pc-samp-launcher/releases/download/v0.0.0.13/Tripoint-City.zip",
-    "sha256":  "cae53eaf3d4fe0ed605a94b57152d6851f9d3e5f459f7db0f23f3eba2785f62a",
-    "zipSha256":  "dd0dcc42f44205297b5fa9c55a7e23d5623dfe73acb61d7929eb0d9c98847dbe",
-    "notes":  "HUD dan peta baru, SkyGFX, dan Proper Fixes (unduhan data sekitar 1,5 GB). Perhatian: pembaruan data menghapus mod yang dipasang sendiri di folder data game, jadi salin dulu kalau mau disimpan.",
+    "version":  "0.0.0.14",
+    "build":  14,
+    "url":  "https://github.com/Tripointcity/tripoint-pc-samp-launcher/releases/download/v0.0.0.14/Tripoint-City-Setup.exe",
+    "zipUrl":  "https://github.com/Tripointcity/tripoint-pc-samp-launcher/releases/download/v0.0.0.14/Tripoint-City.zip",
+    "sha256":  "4352c94d620bc663c566d52cc025f208a8e13b5a552719c3c359b9a6b492ca3d",
+    "zipSha256":  "8b06d6d89ddc8445d4b549e9c127a4d79ad6517debdf9c2938d00ed8fc242044",
+    "notes":  "Perbaikan force close saat masuk kota dan client macet setelah update. Loading jauh lebih cepat. Ikon baru yang sama di semua jendela.",
     "force":  true,
-    "exeSha256":  "86c4afb076eb7a477499c6936fef57f578f28f0cac9ade612cd65903c743d7d2",
-    "exeSize":  45671424,
-    "signature":  "6e2b97f1e2cad27d6351efa78cac14c2afe3956162419e59c5b16b0afc2fb4e116064baaf4481a5448afbf3e6bff2734d66a319618e6e6a5cd8f2b289a84e34b"
+    "exeSha256":  "803ab0528b05bcf87b49efa79dd96278e4f1451eedff89a7c23a5561207a37c2",
+    "exeSize":  45696000,
+    "signature":  "bfc94c700037bc9e7abea38597d0380fea5546ac05c084fa636515b7f0ab1753290c90f119c39d5cb4fe4a74e39d630c5c79f791c3860db894ef669329c9c135"
 }
