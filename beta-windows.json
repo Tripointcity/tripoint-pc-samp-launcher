@@ -1,12 +1,13 @@
 {
-    "version":  "0.0.0.12",
-    "build":  12,
-    "url":  "https://github.com/Tripointcity/tripoint-pc-samp-launcher/releases/download/v0.0.0.12/Tripoint-City-Setup.exe",
-    "zipUrl":  "https://github.com/Tripointcity/tripoint-pc-samp-launcher/releases/download/v0.0.0.12/Tripoint-City.zip",
-    "sha256":  "d86fee9bc13766abe5abeeefa0893dd4e975bde550e7cbaf2917acf30334a3e1",
-    "zipSha256":  "c485e782a58485f35996ce4972345da240e2662b7bf4d737561ae83414d20e45",
-    "notes":  "Client update",
+    "version":  "0.0.0.13",
+    "build":  13,
+    "url":  "https://github.com/Tripointcity/tripoint-pc-samp-launcher/releases/download/v0.0.0.13/Tripoint-City-Setup.exe",
+    "zipUrl":  "https://github.com/Tripointcity/tripoint-pc-samp-launcher/releases/download/v0.0.0.13/Tripoint-City.zip",
+    "sha256":  "cae53eaf3d4fe0ed605a94b57152d6851f9d3e5f459f7db0f23f3eba2785f62a",
+    "zipSha256":  "dd0dcc42f44205297b5fa9c55a7e23d5623dfe73acb61d7929eb0d9c98847dbe",
+    "notes":  "HUD dan peta baru, SkyGFX, dan Proper Fixes (unduhan data sekitar 1,5 GB). Perhatian: pembaruan data menghapus mod yang dipasang sendiri di folder data game, jadi salin dulu kalau mau disimpan.",
     "force":  true,
-    "exeSha256":  "c8c0a47e751d21528884fbd97213af5616dfdffa9d63dd99915b1a110c69ebf7",
-    "exeSize":  21425664
+    "exeSha256":  "86c4afb076eb7a477499c6936fef57f578f28f0cac9ade612cd65903c743d7d2",
+    "exeSize":  45671424,
+    "signature":  "6e2b97f1e2cad27d6351efa78cac14c2afe3956162419e59c5b16b0afc2fb4e116064baaf4481a5448afbf3e6bff2734d66a319618e6e6a5cd8f2b289a84e34b"
 }
