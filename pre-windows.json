@@ -1,12 +1,13 @@
 {
-    "version":  "0.0.1.188",
-    "build":  188,
-    "url":  "https://github.com/Tripointcity/tripoint-pc-samp-launcher/releases/download/pre-v0.0.1.188/Tripoint-City-Pre-Setup.exe",
-    "zipUrl":  "https://github.com/Tripointcity/tripoint-pc-samp-launcher/releases/download/pre-v0.0.1.188/Tripoint-City-Pre.zip",
-    "sha256":  "3301fb90ee6b037c73d0d20b329554b5d26daeca3ebf8e339dedd02dcde018e5",
-    "zipSha256":  "c7703e5c9d3d5d49a6155f791ad448bf490b1f804c8df3ec02cac7b9876bf7de",
-    "notes":  "Client Tripoint City: masuk, cek data, dan main dari satu aplikasi",
+    "version":  "0.0.1.189",
+    "build":  189,
+    "url":  "https://github.com/Tripointcity/tripoint-pc-samp-launcher/releases/download/pre-v0.0.1.189/Tripoint-City-Pre-Setup.exe",
+    "zipUrl":  "https://github.com/Tripointcity/tripoint-pc-samp-launcher/releases/download/pre-v0.0.1.189/Tripoint-City-Pre.zip",
+    "sha256":  "af1cdfd8bb62ac6bc8c4c796441c233b74080c48ce0aa9157112c751b3815c1a",
+    "zipSha256":  "5330fbd2f073153777d61b89d5d7db5de270a08819be0a376429f2728f9e8af3",
+    "notes":  "Perbaikan force close saat masuk kota, macet setelah update, loading lebih cepat, ikon baru.",
     "force":  true,
-    "exeSha256":  "d8b4a40696d71889d6a6d61474e583b09024b83d176e6e8fcacfd890a22e0112",
-    "exeSize":  18343424
+    "exeSha256":  "6e2907ed7d85f2b4b91cddf8f126b47d480c0edcbb642f6bc8b72c08c95648a1",
+    "exeSize":  45696000,
+    "signature":  "6213aa2d4122a1a0140c4d8ac5a5e18ec833ae41175d52279f5f57b8a771099697e8bb30f6c80fe383cde621b995f6db0534f6d91e0c6a89265e8fb2a00ec61e"
 }
