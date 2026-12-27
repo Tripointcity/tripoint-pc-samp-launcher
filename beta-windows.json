@@ -1,13 +1,13 @@
 {
-    "version":  "0.0.0.21",
-    "build":  21,
-    "url":  "https://github.com/Tripointcity/tripoint-pc-samp-launcher/releases/download/v0.0.0.21/Tripoint-City-Setup.exe",
-    "zipUrl":  "https://github.com/Tripointcity/tripoint-pc-samp-launcher/releases/download/v0.0.0.21/Tripoint-City.zip",
-    "sha256":  "060e35a3107bd913bde335c422bc7c0d2295d4a5eddb752fcfdd11df86b60e7c",
-    "zipSha256":  "917e047680b429aa4354fd5a655de32b9525766df73e9eb6f6de1b75aea7cbd5",
-    "notes":  "Perbaikan game yang menutup sendiri setelah Play, ikon kembali ke desain awal",
+    "version":  "0.0.0.22",
+    "build":  22,
+    "url":  "https://github.com/Tripointcity/tripoint-pc-samp-launcher/releases/download/v0.0.0.22/Tripoint-City-Setup.exe",
+    "zipUrl":  "https://github.com/Tripointcity/tripoint-pc-samp-launcher/releases/download/v0.0.0.22/Tripoint-City.zip",
+    "sha256":  "39d5bc2e7fd481d903ecd14b33da4a3b6b23b1b7fa33b517fb63cd83dd3d9d5d",
+    "zipSha256":  "a9230940b71a8dbfbe42906f23f07af596c7d095f471af56147bfb46dd3a3ecd",
+    "notes":  "Hub lebih penuh dengan Elite Pass di dalamnya, tombol balik di kanan, ikon lebih rapi",
     "force":  true,
-    "exeSha256":  "1ad07898b46c8438fd0510bf7d73bc6595d17b923ef6dae5c4c9845eef564929",
-    "exeSize":  45851136,
-    "signature":  "a1824094ca08a087b11315348cbbe6701a3f8195f694126491efa5a0b107fb07e3805850e57a5a2791e42b6ac970e3d911f54656abf880b6924a57230ace0a03"
+    "exeSha256":  "4a05c0fa7d28fac326a380e27486fc8af3b4871763c9d7ca38af2b6cbd945d3b",
+    "exeSize":  45840384,
+    "signature":  "b42425b2d1c7756d7f285c970b816f42d3b3ff62cbd9f1dfa8c965d121a29528e97bb455f8645e1c4678fe55249729644c82bf35a9bd81dff948bcb0ed5c5b9c"
 }
