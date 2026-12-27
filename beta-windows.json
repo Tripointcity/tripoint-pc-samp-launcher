@@ -1,13 +1,13 @@
 {
-    "version":  "0.0.0.20",
-    "build":  20,
-    "url":  "https://github.com/Tripointcity/tripoint-pc-samp-launcher/releases/download/v0.0.0.20/Tripoint-City-Setup.exe",
-    "zipUrl":  "https://github.com/Tripointcity/tripoint-pc-samp-launcher/releases/download/v0.0.0.20/Tripoint-City.zip",
-    "sha256":  "27415b3a54f5ee9f4bedcf41eb4edc12bea19b7cacab8796982ff13d48baee8b",
-    "zipSha256":  "2c5c841e676e34f964274d7b194194b6673914fe793e5d281dd66a742ee86be2",
-    "notes":  "Skala UI halus, geser halaman di Preferensi, teks panjang jalan sendiri, tampilan kaca lebih bersih",
+    "version":  "0.0.0.21",
+    "build":  21,
+    "url":  "https://github.com/Tripointcity/tripoint-pc-samp-launcher/releases/download/v0.0.0.21/Tripoint-City-Setup.exe",
+    "zipUrl":  "https://github.com/Tripointcity/tripoint-pc-samp-launcher/releases/download/v0.0.0.21/Tripoint-City.zip",
+    "sha256":  "060e35a3107bd913bde335c422bc7c0d2295d4a5eddb752fcfdd11df86b60e7c",
+    "zipSha256":  "917e047680b429aa4354fd5a655de32b9525766df73e9eb6f6de1b75aea7cbd5",
+    "notes":  "Perbaikan game yang menutup sendiri setelah Play, ikon kembali ke desain awal",
     "force":  true,
-    "exeSha256":  "0b8e0fe3a58704eec9c927bfbdee839345bd6b5aa855565b4ec6104f2e5be5f6",
-    "exeSize":  45857792,
-    "signature":  "770f8f9ad300590c00e266ca53c25280c12ead24ce69c1ae65606b2a8ce2257ade8a7748ced355470e9670f5a254b8c8600d44814d7cc5008faa4658440d1d28"
+    "exeSha256":  "1ad07898b46c8438fd0510bf7d73bc6595d17b923ef6dae5c4c9845eef564929",
+    "exeSize":  45851136,
+    "signature":  "a1824094ca08a087b11315348cbbe6701a3f8195f694126491efa5a0b107fb07e3805850e57a5a2791e42b6ac970e3d911f54656abf880b6924a57230ace0a03"
 }
