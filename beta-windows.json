@@ -1,13 +1,13 @@
 {
-    "version":  "0.0.0.16",
-    "build":  16,
-    "url":  "https://github.com/Tripointcity/tripoint-pc-samp-launcher/releases/download/v0.0.0.16/Tripoint-City-Setup.exe",
-    "zipUrl":  "https://github.com/Tripointcity/tripoint-pc-samp-launcher/releases/download/v0.0.0.16/Tripoint-City.zip",
-    "sha256":  "dcf62747164ce3ebacceea6bff415e67f667a94e9e7b964087fc55f133c5033f",
-    "zipSha256":  "af453822fea272795172ef4af1c41a8b98b40b5e6cfd132a8c5722efd1775b37",
-    "notes":  "Satu launcher, sekali Play, langsung masuk kota",
+    "version":  "0.0.0.17",
+    "build":  17,
+    "url":  "https://github.com/Tripointcity/tripoint-pc-samp-launcher/releases/download/v0.0.0.17/Tripoint-City-Setup.exe",
+    "zipUrl":  "https://github.com/Tripointcity/tripoint-pc-samp-launcher/releases/download/v0.0.0.17/Tripoint-City.zip",
+    "sha256":  "4b5e42a419e7927f3c4c61182f36059b064c5a585baca11f74a8052ff7e34b2c",
+    "zipSha256":  "6003feda1b27336287bf79449763fddfb5e99b8ce719a0a26db8b0e364fffebb",
+    "notes":  "Tampilan launcher baru: satu tema glass, header seragam, skala UI bisa digeser",
     "force":  true,
-    "exeSha256":  "7ad8057c0ce8fdfb9364a96f7d3078e767abddc4ae272ebd772b56c6ac8edb9e",
-    "exeSize":  45852672,
-    "signature":  "c5857ace90d6174bb8aa70334896101532496a0cddde6f633ca8591325681ba01509278dbb2ca8fe49f4e64d8d4b6b781b480520a9073165ac83fa7eb0381821"
+    "exeSha256":  "afc27ba8da50523deea09edd6c836451fde23c1d668aaea5410899f9ee31fd27",
+    "exeSize":  45831168,
+    "signature":  "f3edc4a80a8f86b841b5a497ab24094ca9ac8c787af8cb3f017b332188ad91b973c1f2173d84519d2fae97f50140d19b7fcd2edd8b9261fb2c4c4abc4e705694"
 }
