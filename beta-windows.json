@@ -1,13 +1,13 @@
 {
-    "version":  "0.0.0.18",
-    "build":  18,
-    "url":  "https://github.com/Tripointcity/tripoint-pc-samp-launcher/releases/download/v0.0.0.18/Tripoint-City-Setup.exe",
-    "zipUrl":  "https://github.com/Tripointcity/tripoint-pc-samp-launcher/releases/download/v0.0.0.18/Tripoint-City.zip",
-    "sha256":  "942ec281074bacab2d720d645d05e3fd3f15913447425fd513436dd26ed60e15",
-    "zipSha256":  "7cb9766797ad05192212c8c7352edd8cf7d24ba372c90a701f68edd22ce50bcb",
-    "notes":  "Cek file sebelum masuk, halaman lebih lebar, info data lengkap, cek username otomatis, ikon baru",
+    "version":  "0.0.0.19",
+    "build":  19,
+    "url":  "https://github.com/Tripointcity/tripoint-pc-samp-launcher/releases/download/v0.0.0.19/Tripoint-City-Setup.exe",
+    "zipUrl":  "https://github.com/Tripointcity/tripoint-pc-samp-launcher/releases/download/v0.0.0.19/Tripoint-City.zip",
+    "sha256":  "af7b969003674de2ca22e14e7328d42aba594b59fe21f6e552e79415899cb7db",
+    "zipSha256":  "7d600f1fe1e956c1d6d032215c056f7736382b3527163da7d5ac6a97feb834d8",
+    "notes":  "Kartu Data game lebih rapi: ukuran unduhan dan status langsung kelihatan",
     "force":  true,
-    "exeSha256":  "0526bb5faad4e2a15aa8d6d2e1305109ab6af556c81d4290a96ed1db06f96ea8",
-    "exeSize":  45859328,
-    "signature":  "cadcba84d4023beeabf45055248fe23aa30adced598ab92ae23413171a96dad7cc7f725de9b6844f0027e01c39386e53cb6467c7ad4e007dbea636a239844128"
+    "exeSha256":  "c670088afb50d4dc4a3e3ca822934820623aa269cb331a800608a067da09ca9b",
+    "exeSize":  45848064,
+    "signature":  "3573384d6f74084a356bc8d9275afa79bf2ef74b950a45c8cb85300aef1ea548ace244585e083282e59d5940f19b9c83dac0d7d20b185ca835a436c86618fb78"
 }
