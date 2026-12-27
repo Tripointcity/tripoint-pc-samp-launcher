@@ -1,13 +1,13 @@
 {
-    "version":  "0.0.0.15",
-    "build":  15,
-    "url":  "https://github.com/Tripointcity/tripoint-pc-samp-launcher/releases/download/v0.0.0.15/Tripoint-City-Setup.exe",
-    "zipUrl":  "https://github.com/Tripointcity/tripoint-pc-samp-launcher/releases/download/v0.0.0.15/Tripoint-City.zip",
-    "sha256":  "bf1a32f81de7d01700ec98c7d3618a193c76c52826d13fe153f2fc201c34ba8d",
-    "zipSha256":  "825fbea6d2f50839534c48dd145cc50bf90ee2a307f4104fdd5b2b7ae135ac18",
-    "notes":  "Client Tripoint City",
+    "version":  "0.0.0.16",
+    "build":  16,
+    "url":  "https://github.com/Tripointcity/tripoint-pc-samp-launcher/releases/download/v0.0.0.16/Tripoint-City-Setup.exe",
+    "zipUrl":  "https://github.com/Tripointcity/tripoint-pc-samp-launcher/releases/download/v0.0.0.16/Tripoint-City.zip",
+    "sha256":  "dcf62747164ce3ebacceea6bff415e67f667a94e9e7b964087fc55f133c5033f",
+    "zipSha256":  "af453822fea272795172ef4af1c41a8b98b40b5e6cfd132a8c5722efd1775b37",
+    "notes":  "Satu launcher, sekali Play, langsung masuk kota",
     "force":  true,
-    "exeSha256":  "21322f7281ef4e31a3d397e54103d7369989fb9c41a80b0e6edb08939cbc0899",
-    "exeSize":  45847040,
-    "signature":  "9f6cc8cba25229d38eec996530ab73596203c09450a1a43002dfc50a33a8936636ee152cec4f2476bbed2fb440b1d792ca25a163049551b2dbfcbc364cc95bdc"
+    "exeSha256":  "7ad8057c0ce8fdfb9364a96f7d3078e767abddc4ae272ebd772b56c6ac8edb9e",
+    "exeSize":  45852672,
+    "signature":  "c5857ace90d6174bb8aa70334896101532496a0cddde6f633ca8591325681ba01509278dbb2ca8fe49f4e64d8d4b6b781b480520a9073165ac83fa7eb0381821"
 }
