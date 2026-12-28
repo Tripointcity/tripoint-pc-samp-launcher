@@ -1,13 +1,13 @@
 {
-    "version":  "0.0.0.27",
-    "build":  27,
-    "url":  "https://github.com/Tripointcity/tripoint-pc-samp-launcher/releases/download/v0.0.0.27/Tripoint-City-Setup.exe",
-    "zipUrl":  "https://github.com/Tripointcity/tripoint-pc-samp-launcher/releases/download/v0.0.0.27/Tripoint-City.zip",
-    "sha256":  "aac0db6a5508644ef79dc07a8f5f9f3123aafbb0cbf8fbbcb2e05b8b661bff1b",
-    "zipSha256":  "943e963bb8dbb78f607afbce22573bbf61a991c523180d8f2b734cfc549bb0b5",
-    "notes":  "Android cukup sekali Play, titik sandi diperkecil, teks tab masuk pas di tengah",
+    "version":  "0.0.0.1",
+    "build":  1,
+    "url":  "https://github.com/Tripointcity/tripoint-pc-samp-launcher/releases/download/client-v0.0.0.1/Tripoint-City-Setup.exe",
+    "zipUrl":  "https://github.com/Tripointcity/tripoint-pc-samp-launcher/releases/download/client-v0.0.0.1/Tripoint-City.zip",
+    "sha256":  "fb439a207436784889423575626f3c093a26d3b460774224d0ed7e45b501b834",
+    "zipSha256":  "b9b2876f854880ac49127deedaa3f328dc5635fba3088fff4882451e6a5d3fc8",
+    "notes":  "Data diunduh terkompresi, RoSA + Proper Fixes, login Android 64-bit diperbaiki",
     "force":  true,
-    "exeSha256":  "f027122f2b280068c2dfaccc1cdf543a833547dc9597e6bc32ebacbc04048f53",
-    "exeSize":  45777408,
-    "signature":  "f43a286c7af5ae39e50fa55499a91d076fbed1b2916691a2e3eada9613013ddef8f6ab81b5e81dfc7f8472ff2cba7cf1fc1f221a93ca16e3797b9608cc010c6b"
+    "exeSha256":  "1d5227de461b914b3052b7216a7b91f5aa5682d237bdcb1aeb8890cbed283269",
+    "exeSize":  45789696,
+    "signature":  "3050c06dc8d8797642bbc701cd090a9de88b2bc724cf13bca3b069fd0ed4aa728517cd8208c887730ce52b8556d8b55a7725a72ddd9da0c5912b098787161540"
 }
