@@ -1,13 +1,13 @@
 {
-    "version":  "0.0.0.25",
-    "build":  25,
-    "url":  "https://github.com/Tripointcity/tripoint-pc-samp-launcher/releases/download/v0.0.0.25/Tripoint-City-Setup.exe",
-    "zipUrl":  "https://github.com/Tripointcity/tripoint-pc-samp-launcher/releases/download/v0.0.0.25/Tripoint-City.zip",
-    "sha256":  "3a87324fd6528e4316750dd0b580b71579899de4c018a7d7fbfed7d8c198df44",
-    "zipSha256":  "3aa25a5abf2ba9c321d15382df40cb30cfe09d77dbeff06680fed480f3ab9b32",
-    "notes":  "Panel update dan download data lebih rapi, unduhan macet dilanjutkan otomatis, toggle baru",
+    "version":  "0.0.0.26",
+    "build":  26,
+    "url":  "https://github.com/Tripointcity/tripoint-pc-samp-launcher/releases/download/v0.0.0.26/Tripoint-City-Setup.exe",
+    "zipUrl":  "https://github.com/Tripointcity/tripoint-pc-samp-launcher/releases/download/v0.0.0.26/Tripoint-City.zip",
+    "sha256":  "139c46df8fb0aa98325c83f7d3bf2f465d43bbd57740fb12155f2bbf297c9147",
+    "zipSha256":  "601894c4e691a0f1b8250d737d66df2be026afeb602f5550dad1d7a069cd82b2",
+    "notes":  "Konfirmasi Are you sure sebelum keluar akun, ganti kata sandi, dan batal unduh",
     "force":  true,
-    "exeSha256":  "fe2171c0436423c683020313ce43205fcd26a63cbedee8507b9fbe3ec63eef85",
-    "exeSize":  45750784,
-    "signature":  "2dfcfce06a740c6b5f07bf479c5b6b101b97e8565a2661a510e508a6a72c5d46cd13b44b8f6cb7029acce34e8a6902d5c23bd0e64d9a99c9ab1570fc5fdf3ec5"
+    "exeSha256":  "1306791eb7d10a9fca5649fd74138b8c94a1feca533ded351387db3f9628345d",
+    "exeSize":  45775872,
+    "signature":  "f10b6c2267a422be6f144d394e88482042c968e35333814983d062a73a7560ab68b86fc6bddc70a0c011ebde8fa7e665402cb3de11301f2dfc7abc543f8b9f3a"
 }
