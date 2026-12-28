@@ -1,13 +1,13 @@
 {
-    "version":  "0.0.0.23",
-    "build":  23,
-    "url":  "https://github.com/Tripointcity/tripoint-pc-samp-launcher/releases/download/v0.0.0.23/Tripoint-City-Setup.exe",
-    "zipUrl":  "https://github.com/Tripointcity/tripoint-pc-samp-launcher/releases/download/v0.0.0.23/Tripoint-City.zip",
-    "sha256":  "2ddf43c9c102dc7ed81d118e2980d46c08be0f3c48c0a321aaecf8410410444c",
-    "zipSha256":  "2c80cafe3e5aee0215f8eb18f91cfe3d7899571076d8bc86b47511fad24eab92",
-    "notes":  "\n- Catatan pembaruan jadi daftar\n- Pengaturan skala UI dihapus, ukuran ikut layar\n- Halaman mengisi penuh lebar layar",
+    "version":  "0.0.0.24",
+    "build":  24,
+    "url":  "https://github.com/Tripointcity/tripoint-pc-samp-launcher/releases/download/v0.0.0.24/Tripoint-City-Setup.exe",
+    "zipUrl":  "https://github.com/Tripointcity/tripoint-pc-samp-launcher/releases/download/v0.0.0.24/Tripoint-City.zip",
+    "sha256":  "de023feef8fd83ada415c5f5f517fbe2e952fd9e406271f5644e29a445ec5cb0",
+    "zipSha256":  "cd22c6638b12189f5ca896ddb8bef58f996ddf7eb1669061318145232d7c43ee",
+    "notes":  "- Loading baru: persen dan \"Loading\" di kanan bawah, bar penuh\n- Layar masuk disamakan dengan Home\n- Judul dan menu berbahasa Inggris, keterangan tetap Indonesia\n- Deskripsi kartu Hub terbaca utuh",
     "force":  true,
-    "exeSha256":  "eaffd0b51f69cf6a50401cce911a239f244aa5959281c5bf45810af6ac56f611",
-    "exeSize":  45812736,
-    "signature":  "981f8fd9caef581d69f96de5beb2d86d75d4fefa3ee383fe9dcbc7ac0a388da80b140d3708366d8a46db5740f7d8e02b1a1252d927ded091adcb13d99d870690"
+    "exeSha256":  "96ac98c4c00f8bb557fb818e434aec76bbbf2ac005451e99cd0ba859c86c97e3",
+    "exeSize":  45790720,
+    "signature":  "50779a7f619f3842fca2af41c4027ddca470b5c7568de741eb58cff156f23b6ab91906142044584c669fa297fdb868b1ad7909ac21e5b64597c920769b4d79ce"
 }
