@@ -1,13 +1,13 @@
 {
-    "version":  "0.0.0.24",
-    "build":  24,
-    "url":  "https://github.com/Tripointcity/tripoint-pc-samp-launcher/releases/download/v0.0.0.24/Tripoint-City-Setup.exe",
-    "zipUrl":  "https://github.com/Tripointcity/tripoint-pc-samp-launcher/releases/download/v0.0.0.24/Tripoint-City.zip",
-    "sha256":  "de023feef8fd83ada415c5f5f517fbe2e952fd9e406271f5644e29a445ec5cb0",
-    "zipSha256":  "cd22c6638b12189f5ca896ddb8bef58f996ddf7eb1669061318145232d7c43ee",
-    "notes":  "- Loading baru: persen dan \"Loading\" di kanan bawah, bar penuh\n- Layar masuk disamakan dengan Home\n- Judul dan menu berbahasa Inggris, keterangan tetap Indonesia\n- Deskripsi kartu Hub terbaca utuh",
+    "version":  "0.0.0.25",
+    "build":  25,
+    "url":  "https://github.com/Tripointcity/tripoint-pc-samp-launcher/releases/download/v0.0.0.25/Tripoint-City-Setup.exe",
+    "zipUrl":  "https://github.com/Tripointcity/tripoint-pc-samp-launcher/releases/download/v0.0.0.25/Tripoint-City.zip",
+    "sha256":  "3a87324fd6528e4316750dd0b580b71579899de4c018a7d7fbfed7d8c198df44",
+    "zipSha256":  "3aa25a5abf2ba9c321d15382df40cb30cfe09d77dbeff06680fed480f3ab9b32",
+    "notes":  "Panel update dan download data lebih rapi, unduhan macet dilanjutkan otomatis, toggle baru",
     "force":  true,
-    "exeSha256":  "96ac98c4c00f8bb557fb818e434aec76bbbf2ac005451e99cd0ba859c86c97e3",
-    "exeSize":  45790720,
-    "signature":  "50779a7f619f3842fca2af41c4027ddca470b5c7568de741eb58cff156f23b6ab91906142044584c669fa297fdb868b1ad7909ac21e5b64597c920769b4d79ce"
+    "exeSha256":  "fe2171c0436423c683020313ce43205fcd26a63cbedee8507b9fbe3ec63eef85",
+    "exeSize":  45750784,
+    "signature":  "2dfcfce06a740c6b5f07bf479c5b6b101b97e8565a2661a510e508a6a72c5d46cd13b44b8f6cb7029acce34e8a6902d5c23bd0e64d9a99c9ab1570fc5fdf3ec5"
 }
