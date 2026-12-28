@@ -1,13 +1,13 @@
 {
-    "version":  "0.0.0.26",
-    "build":  26,
-    "url":  "https://github.com/Tripointcity/tripoint-pc-samp-launcher/releases/download/v0.0.0.26/Tripoint-City-Setup.exe",
-    "zipUrl":  "https://github.com/Tripointcity/tripoint-pc-samp-launcher/releases/download/v0.0.0.26/Tripoint-City.zip",
-    "sha256":  "139c46df8fb0aa98325c83f7d3bf2f465d43bbd57740fb12155f2bbf297c9147",
-    "zipSha256":  "601894c4e691a0f1b8250d737d66df2be026afeb602f5550dad1d7a069cd82b2",
-    "notes":  "Konfirmasi Are you sure sebelum keluar akun, ganti kata sandi, dan batal unduh",
+    "version":  "0.0.0.27",
+    "build":  27,
+    "url":  "https://github.com/Tripointcity/tripoint-pc-samp-launcher/releases/download/v0.0.0.27/Tripoint-City-Setup.exe",
+    "zipUrl":  "https://github.com/Tripointcity/tripoint-pc-samp-launcher/releases/download/v0.0.0.27/Tripoint-City.zip",
+    "sha256":  "aac0db6a5508644ef79dc07a8f5f9f3123aafbb0cbf8fbbcb2e05b8b661bff1b",
+    "zipSha256":  "943e963bb8dbb78f607afbce22573bbf61a991c523180d8f2b734cfc549bb0b5",
+    "notes":  "Android cukup sekali Play, titik sandi diperkecil, teks tab masuk pas di tengah",
     "force":  true,
-    "exeSha256":  "1306791eb7d10a9fca5649fd74138b8c94a1feca533ded351387db3f9628345d",
-    "exeSize":  45775872,
-    "signature":  "f10b6c2267a422be6f144d394e88482042c968e35333814983d062a73a7560ab68b86fc6bddc70a0c011ebde8fa7e665402cb3de11301f2dfc7abc543f8b9f3a"
+    "exeSha256":  "f027122f2b280068c2dfaccc1cdf543a833547dc9597e6bc32ebacbc04048f53",
+    "exeSize":  45777408,
+    "signature":  "f43a286c7af5ae39e50fa55499a91d076fbed1b2916691a2e3eada9613013ddef8f6ab81b5e81dfc7f8472ff2cba7cf1fc1f221a93ca16e3797b9608cc010c6b"
 }
