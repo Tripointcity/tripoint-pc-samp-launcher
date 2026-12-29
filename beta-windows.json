@@ -1,13 +1,13 @@
 {
-    "version":  "0.0.0.3",
-    "build":  3,
-    "url":  "https://github.com/Tripointcity/tripoint-pc-samp-launcher/releases/download/client-v0.0.0.3/Tripoint-City-Setup.exe",
-    "zipUrl":  "https://github.com/Tripointcity/tripoint-pc-samp-launcher/releases/download/client-v0.0.0.3/Tripoint-City.zip",
-    "sha256":  "5377d9ea3be52e8a63fbc31eadaa76b5748e73350e295ca4763986e740e0c281",
-    "zipSha256":  "df0b0c135fd90692697b5a51fc6e87acb538047a17da3c66495a40f7b917d5ec",
-    "notes":  "Judul tidak pecah lagi, launcher lebih lebar, layar loading bertahan sampai masuk kota, tombol HP disembunyikan saat loading",
+    "version":  "0.0.0.4",
+    "build":  4,
+    "url":  "https://github.com/Tripointcity/tripoint-pc-samp-launcher/releases/download/client-v0.0.0.4/Tripoint-City-Setup.exe",
+    "zipUrl":  "https://github.com/Tripointcity/tripoint-pc-samp-launcher/releases/download/client-v0.0.0.4/Tripoint-City.zip",
+    "sha256":  "a0ca1b4b42ada21e3ee949ad249a5cda9de051ddb23dd374d9b2da1375bd371a",
+    "zipSha256":  "29fa4671f80f669aa2da35e780682f7255345c30098462dbbe4b3200fcf37d33",
+    "notes":  "Ruangan karakter muncul lengkap, tidak macet lagi saat alt-tab, layar loading bertahan sampai ruangan siap, menu mengisi layar besar",
     "force":  true,
-    "exeSha256":  "48773f779155af63c2a8fc03d52800866dbe482ca8a127b0211ece90df37748f",
-    "exeSize":  36048384,
-    "signature":  "fafd0406a9b46587ad5edb0a19c173549bd63b5663aff480919963b077ce5a79366fb97e50cbc1a3ac9b6fdd40a0c90ff6c65e328e33bc9c588d2ea880aaf7c0"
+    "exeSha256":  "68c768c6f8d6be678cb0c5ea6b35f70e80c6bdbc160a1de6b6fde8c48d02a652",
+    "exeSize":  36065280,
+    "signature":  "dc2cd4b8b1400ab3ac847808d3017ff961ebf2bcbfcb4c19215cb285aaf5c834924bfd094656663569625a542810cab75f86658d86ecb9a6fa2fc17b89c6a0e2"
 }
