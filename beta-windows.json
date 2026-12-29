@@ -1,13 +1,13 @@
 {
-    "version":  "0.0.0.2",
-    "build":  2,
-    "url":  "https://github.com/Tripointcity/tripoint-pc-samp-launcher/releases/download/client-v0.0.0.2/Tripoint-City-Setup.exe",
-    "zipUrl":  "https://github.com/Tripointcity/tripoint-pc-samp-launcher/releases/download/client-v0.0.0.2/Tripoint-City.zip",
-    "sha256":  "9a163c95ac92f57ce411ed6e21325b01df23f28ee3c9f2e892ca226a36615579",
-    "zipSha256":  "ef96043c91ace52f957c99c1dd46fdd2964f230d44f492e4a039f026726845ec",
-    "notes":  "UI baru, optimisasi game dan menu, ukuran lebih kecil",
+    "version":  "0.0.0.3",
+    "build":  3,
+    "url":  "https://github.com/Tripointcity/tripoint-pc-samp-launcher/releases/download/client-v0.0.0.3/Tripoint-City-Setup.exe",
+    "zipUrl":  "https://github.com/Tripointcity/tripoint-pc-samp-launcher/releases/download/client-v0.0.0.3/Tripoint-City.zip",
+    "sha256":  "5377d9ea3be52e8a63fbc31eadaa76b5748e73350e295ca4763986e740e0c281",
+    "zipSha256":  "df0b0c135fd90692697b5a51fc6e87acb538047a17da3c66495a40f7b917d5ec",
+    "notes":  "Judul tidak pecah lagi, launcher lebih lebar, layar loading bertahan sampai masuk kota, tombol HP disembunyikan saat loading",
     "force":  true,
-    "exeSha256":  "a912681f2371251e3b220b02bd181cc0485ba965a58a8aa01d22d3dc4de8b990",
-    "exeSize":  36047872,
-    "signature":  "5306a8b6c02e01d6646f901cfd779788c709fd12b6717f8a1165522b60118c5760c71c1ca0cb60de154c75359f78a0a535593e6e57f273f6a126b8dc7c964fff"
+    "exeSha256":  "48773f779155af63c2a8fc03d52800866dbe482ca8a127b0211ece90df37748f",
+    "exeSize":  36048384,
+    "signature":  "fafd0406a9b46587ad5edb0a19c173549bd63b5663aff480919963b077ce5a79366fb97e50cbc1a3ac9b6fdd40a0c90ff6c65e328e33bc9c588d2ea880aaf7c0"
 }
