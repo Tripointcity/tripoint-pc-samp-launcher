@@ -1,13 +1,13 @@
 {
-    "version":  "0.0.0.1",
-    "build":  1,
-    "url":  "https://github.com/Tripointcity/tripoint-pc-samp-launcher/releases/download/client-v0.0.0.1/Tripoint-City-Setup.exe",
-    "zipUrl":  "https://github.com/Tripointcity/tripoint-pc-samp-launcher/releases/download/client-v0.0.0.1/Tripoint-City.zip",
-    "sha256":  "fb439a207436784889423575626f3c093a26d3b460774224d0ed7e45b501b834",
-    "zipSha256":  "b9b2876f854880ac49127deedaa3f328dc5635fba3088fff4882451e6a5d3fc8",
-    "notes":  "Data diunduh terkompresi, RoSA + Proper Fixes, login Android 64-bit diperbaiki",
+    "version":  "0.0.0.2",
+    "build":  2,
+    "url":  "https://github.com/Tripointcity/tripoint-pc-samp-launcher/releases/download/client-v0.0.0.2/Tripoint-City-Setup.exe",
+    "zipUrl":  "https://github.com/Tripointcity/tripoint-pc-samp-launcher/releases/download/client-v0.0.0.2/Tripoint-City.zip",
+    "sha256":  "9a163c95ac92f57ce411ed6e21325b01df23f28ee3c9f2e892ca226a36615579",
+    "zipSha256":  "ef96043c91ace52f957c99c1dd46fdd2964f230d44f492e4a039f026726845ec",
+    "notes":  "UI baru, optimisasi game dan menu, ukuran lebih kecil",
     "force":  true,
-    "exeSha256":  "1d5227de461b914b3052b7216a7b91f5aa5682d237bdcb1aeb8890cbed283269",
-    "exeSize":  45789696,
-    "signature":  "3050c06dc8d8797642bbc701cd090a9de88b2bc724cf13bca3b069fd0ed4aa728517cd8208c887730ce52b8556d8b55a7725a72ddd9da0c5912b098787161540"
+    "exeSha256":  "a912681f2371251e3b220b02bd181cc0485ba965a58a8aa01d22d3dc4de8b990",
+    "exeSize":  36047872,
+    "signature":  "5306a8b6c02e01d6646f901cfd779788c709fd12b6717f8a1165522b60118c5760c71c1ca0cb60de154c75359f78a0a535593e6e57f273f6a126b8dc7c964fff"
 }
