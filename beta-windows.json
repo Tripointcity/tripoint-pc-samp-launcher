@@ -1,13 +1,13 @@
 {
-    "version":  "0.0.0.5",
-    "build":  5,
-    "url":  "https://github.com/Tripointcity/tripoint-pc-samp-launcher/releases/download/client-v0.0.0.5/Tripoint-City-Setup.exe",
-    "zipUrl":  "https://github.com/Tripointcity/tripoint-pc-samp-launcher/releases/download/client-v0.0.0.5/Tripoint-City.zip",
-    "sha256":  "6a35c799de75f1240f2195a70783afd38b4b440f008b8e8aadaf7d7f52438a86",
-    "zipSha256":  "cc85715a2f400fd1ce838fdb593b6dbc776193ffd16be6f4657d9038394ad29b",
-    "notes":  "Menu lebih ringan, gambar di HP tidak ketarik lagi, pilihan resolusi 1080/720/480, tombol HP lebih besar, dialog tidak bentrok dengan menu pause",
+    "version":  "0.0.0.6",
+    "build":  6,
+    "url":  "https://github.com/Tripointcity/tripoint-pc-samp-launcher/releases/download/client-v0.0.0.6/Tripoint-City-Setup.exe",
+    "zipUrl":  "https://github.com/Tripointcity/tripoint-pc-samp-launcher/releases/download/client-v0.0.0.6/Tripoint-City.zip",
+    "sha256":  "66f13f5a6216593151335da33a866fe9697e9c8269b52e2bba3784914196ed17",
+    "zipSha256":  "cf406acc306803ca342dff575cf0a3b471579d703f4a396d2876e7f13c686835",
+    "notes":  "Tampilan menu jeda, settings, dan keybind dirapikan",
     "force":  true,
-    "exeSha256":  "0eea1c4e096293f5dd2d0d74358f69c105336fbc4e9cd8193a77a4f82b54a598",
-    "exeSize":  35954176,
-    "signature":  "73298ab9ab15e1687e746a9bf42a599fb8c3e2c91301374fff2e17b9aa36d6383069f5d7e577e9bc0c3759c19b2bf65f14d0a03f8c756bd85b29314d71dd32b2"
+    "exeSha256":  "09e029b5f2a977f6dc3d6f760cd45e9c83301c30f6544500e58c31eec11f7069",
+    "exeSize":  36037120,
+    "signature":  "5012bfa50f5bf2f8f9b3254238f768f528e88259fd9bf36efdf5cb668d0524a74c240f9b380ca160c43ea7d79d518896baa38b60d51329bdd653a9a159de62c5"
 }
