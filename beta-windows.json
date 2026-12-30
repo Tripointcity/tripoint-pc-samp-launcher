@@ -1,13 +1,13 @@
 {
-    "version":  "0.0.0.4",
-    "build":  4,
-    "url":  "https://github.com/Tripointcity/tripoint-pc-samp-launcher/releases/download/client-v0.0.0.4/Tripoint-City-Setup.exe",
-    "zipUrl":  "https://github.com/Tripointcity/tripoint-pc-samp-launcher/releases/download/client-v0.0.0.4/Tripoint-City.zip",
-    "sha256":  "a0ca1b4b42ada21e3ee949ad249a5cda9de051ddb23dd374d9b2da1375bd371a",
-    "zipSha256":  "29fa4671f80f669aa2da35e780682f7255345c30098462dbbe4b3200fcf37d33",
-    "notes":  "Ruangan karakter muncul lengkap, tidak macet lagi saat alt-tab, layar loading bertahan sampai ruangan siap, menu mengisi layar besar",
+    "version":  "0.0.0.5",
+    "build":  5,
+    "url":  "https://github.com/Tripointcity/tripoint-pc-samp-launcher/releases/download/client-v0.0.0.5/Tripoint-City-Setup.exe",
+    "zipUrl":  "https://github.com/Tripointcity/tripoint-pc-samp-launcher/releases/download/client-v0.0.0.5/Tripoint-City.zip",
+    "sha256":  "6a35c799de75f1240f2195a70783afd38b4b440f008b8e8aadaf7d7f52438a86",
+    "zipSha256":  "cc85715a2f400fd1ce838fdb593b6dbc776193ffd16be6f4657d9038394ad29b",
+    "notes":  "Menu lebih ringan, gambar di HP tidak ketarik lagi, pilihan resolusi 1080/720/480, tombol HP lebih besar, dialog tidak bentrok dengan menu pause",
     "force":  true,
-    "exeSha256":  "68c768c6f8d6be678cb0c5ea6b35f70e80c6bdbc160a1de6b6fde8c48d02a652",
-    "exeSize":  36065280,
-    "signature":  "dc2cd4b8b1400ab3ac847808d3017ff961ebf2bcbfcb4c19215cb285aaf5c834924bfd094656663569625a542810cab75f86658d86ecb9a6fa2fc17b89c6a0e2"
+    "exeSha256":  "0eea1c4e096293f5dd2d0d74358f69c105336fbc4e9cd8193a77a4f82b54a598",
+    "exeSize":  35954176,
+    "signature":  "73298ab9ab15e1687e746a9bf42a599fb8c3e2c91301374fff2e17b9aa36d6383069f5d7e577e9bc0c3759c19b2bf65f14d0a03f8c756bd85b29314d71dd32b2"
 }
