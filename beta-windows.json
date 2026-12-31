@@ -1,13 +1,13 @@
 {
-    "version":  "0.0.0.7",
-    "build":  7,
-    "url":  "https://github.com/Tripointcity/tripoint-pc-samp-launcher/releases/download/client-v0.0.0.7/Tripoint-City-Setup.exe",
-    "zipUrl":  "https://github.com/Tripointcity/tripoint-pc-samp-launcher/releases/download/client-v0.0.0.7/Tripoint-City.zip",
-    "sha256":  "0dc3dae7fee24d2dd53ca794cbb5f7cdc60e382d87056bbd7c71b23844824ae1",
-    "zipSha256":  "53c1c7808e09c8af97ef623232435491ebd49c8198324dfaf6fdd29294b4770b",
-    "notes":  "FPS dikunci 60 dan lebih stabil, peta lebih mulus, unduhan lebih kecil (radio mobil tidak diunduh)",
+    "version":  "0.0.0.8",
+    "build":  8,
+    "url":  "https://github.com/Tripointcity/tripoint-pc-samp-launcher/releases/download/client-v0.0.0.8/Tripoint-City-Setup.exe",
+    "zipUrl":  "https://github.com/Tripointcity/tripoint-pc-samp-launcher/releases/download/client-v0.0.0.8/Tripoint-City.zip",
+    "sha256":  "d1b9ba343d143c4e1c5634b41e24f6bdb47a9d270daf3a62fac2b97128cb3329",
+    "zipSha256":  "cd5105b89db18c37f13dd606b7baace41826078adaf98a1f2e1081b9a3c416ca",
+    "notes":  "Client Tripoint City",
     "force":  true,
-    "exeSha256":  "a0cf85515e9bfc5f5f7b33720bf2c2b550e24357ce8ffc4867adf39358dca1eb",
+    "exeSha256":  "1cc56dea216995a54c33d654da68dd4d68d0831324879bb92e87a621bef64035",
     "exeSize":  36290048,
-    "signature":  "cd43dd73d3d3143cdcbc7127d34fa5da48bc74d053e3cc78ece79211c253ce8f40dbdf21e0614fb32b0b05ed0c48bc3e944ea65558517cdb16bb56a14d812b3b"
+    "signature":  "e0475e740e87b8699c8e2fd16ef60caff367f1d7222935885e0ec21f1a1361b6e3eea490e4b74271bf9e971d7c113ed12038cc1a940d2e2d3703088f2e9623b8"
 }
