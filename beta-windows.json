@@ -1,13 +1,13 @@
 {
-    "version":  "0.0.0.8",
-    "build":  8,
-    "url":  "https://github.com/Tripointcity/tripoint-pc-samp-launcher/releases/download/client-v0.0.0.8/Tripoint-City-Setup.exe",
-    "zipUrl":  "https://github.com/Tripointcity/tripoint-pc-samp-launcher/releases/download/client-v0.0.0.8/Tripoint-City.zip",
-    "sha256":  "d1b9ba343d143c4e1c5634b41e24f6bdb47a9d270daf3a62fac2b97128cb3329",
-    "zipSha256":  "cd5105b89db18c37f13dd606b7baace41826078adaf98a1f2e1081b9a3c416ca",
-    "notes":  "Client Tripoint City",
+    "version":  "0.0.0.9",
+    "build":  9,
+    "url":  "https://github.com/Tripointcity/tripoint-pc-samp-launcher/releases/download/client-v0.0.0.9/Tripoint-City-Setup.exe",
+    "zipUrl":  "https://github.com/Tripointcity/tripoint-pc-samp-launcher/releases/download/client-v0.0.0.9/Tripoint-City.zip",
+    "sha256":  "f74e136988b9424c8e045ca44e76260214bc6024e006191ebf7ba13bd3cb43ea",
+    "zipSha256":  "224b3f22c24901bb0f5f7b642d6df72cb91389484ba5a530b526f86571c5b12c",
+    "notes":  "Map besar tidak bolong dan tidak goyang lagi, kota disiapkan di balik loading screen, dan perbaikan force close.",
     "force":  true,
-    "exeSha256":  "1cc56dea216995a54c33d654da68dd4d68d0831324879bb92e87a621bef64035",
-    "exeSize":  36290048,
-    "signature":  "e0475e740e87b8699c8e2fd16ef60caff367f1d7222935885e0ec21f1a1361b6e3eea490e4b74271bf9e971d7c113ed12038cc1a940d2e2d3703088f2e9623b8"
+    "exeSha256":  "f600ebc34c490dc6277609b7a6865980c7685ce34ddffc9627b043ef4bded613",
+    "exeSize":  36307456,
+    "signature":  "1dec2cdd05674f5a6859baf9a937e7ca81fabd4bf0fb8be8f8d1a7bfa7f2304130011c7c2fc4431a3158c6598d674a6750d0698ca16281e99233d4d251a30f6c"
 }
