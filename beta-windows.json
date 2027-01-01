@@ -1,13 +1,13 @@
 {
-    "version":  "0.0.0.9",
-    "build":  9,
-    "url":  "https://github.com/Tripointcity/tripoint-pc-samp-launcher/releases/download/client-v0.0.0.9/Tripoint-City-Setup.exe",
-    "zipUrl":  "https://github.com/Tripointcity/tripoint-pc-samp-launcher/releases/download/client-v0.0.0.9/Tripoint-City.zip",
-    "sha256":  "f74e136988b9424c8e045ca44e76260214bc6024e006191ebf7ba13bd3cb43ea",
-    "zipSha256":  "224b3f22c24901bb0f5f7b642d6df72cb91389484ba5a530b526f86571c5b12c",
-    "notes":  "Map besar tidak bolong dan tidak goyang lagi, kota disiapkan di balik loading screen, dan perbaikan force close.",
+    "version":  "0.0.0.10",
+    "build":  10,
+    "url":  "https://github.com/Tripointcity/tripoint-pc-samp-launcher/releases/download/client-v0.0.0.10/Tripoint-City-Setup.exe",
+    "zipUrl":  "https://github.com/Tripointcity/tripoint-pc-samp-launcher/releases/download/client-v0.0.0.10/Tripoint-City.zip",
+    "sha256":  "f1ae31fdfc39119733e2a890a583b0e828798f7c2c76028532ad4d54935f7210",
+    "zipSha256":  "cf107d700a17805bf71d632700b9af51d7e79049b50a3fa462e6e47cbd622545",
+    "notes":  "Lebih ringan: menu, gambar loading, dan film pembuka GTA tidak dimuat lagi. APK lebih kecil. Peta dan menu pause disiapkan saat loading.",
     "force":  true,
-    "exeSha256":  "f600ebc34c490dc6277609b7a6865980c7685ce34ddffc9627b043ef4bded613",
-    "exeSize":  36307456,
-    "signature":  "1dec2cdd05674f5a6859baf9a937e7ca81fabd4bf0fb8be8f8d1a7bfa7f2304130011c7c2fc4431a3158c6598d674a6750d0698ca16281e99233d4d251a30f6c"
+    "exeSha256":  "6cf70d568d347eeb4accc7a08c98454e75662ba666f6482f79dc85dfef3744d0",
+    "exeSize":  36320256,
+    "signature":  "67df00cb311eab271e0689028f661fc162147d192e664587740ac7b0403e973c1b85882d7435b59cb70ca286434cac10b4e8181e47c9effa5e6c11eed076a587"
 }
