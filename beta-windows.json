@@ -1,13 +1,13 @@
 {
-    "version":  "0.0.0.12",
-    "build":  12,
-    "url":  "https://github.com/Tripointcity/tripoint-pc-samp-launcher/releases/download/client-v0.0.0.12/Tripoint-City-Setup.exe",
-    "zipUrl":  "https://github.com/Tripointcity/tripoint-pc-samp-launcher/releases/download/client-v0.0.0.12/Tripoint-City.zip",
-    "sha256":  "a2afe73c9f0958369d9fcc0b014d7ec708c2dc25a8f4c339a57bf94b5568de12",
-    "zipSha256":  "a4cec06901617f1b4c4aa7bfe982b9344ca0ada5041e22bd278949fad318650d",
-    "notes":  "Android: FPS lebih ringan di HP, catatan performa otomatis di log",
+    "version":  "0.0.0.13",
+    "build":  13,
+    "url":  "https://github.com/Tripointcity/tripoint-pc-samp-launcher/releases/download/client-v0.0.0.13/Tripoint-City-Setup.exe",
+    "zipUrl":  "https://github.com/Tripointcity/tripoint-pc-samp-launcher/releases/download/client-v0.0.0.13/Tripoint-City.zip",
+    "sha256":  "2d446a3c1105ada4a8ac119fca29e5025a06cc1d25ab17f2cec9c8c5ac633c8e",
+    "zipSha256":  "12b97b625b070939ddf9d8fcb3df4fd0682465b218b801942b7b4b189314c2ee",
+    "notes":  "FPS lebih stabil, terutama di HP: warna layar lebih ringan, resolusi dunia menyesuaikan saat GPU berat, loading menunggu lancar",
     "force":  true,
-    "exeSha256":  "3cc4d4768deb5ebc4cb522e4d062aaeae44eaedba2cd690a4d8c5ea8d367e946",
-    "exeSize":  36320256,
-    "signature":  "7ffd2010c34e1aceb9ac36b9c460e7cf17ec7a0a67fb749de0f200b51a6e9dc674c19fabf26b51e03d7fab103fcb145a8afc1b855fbbf1007ebce425ac802437"
+    "exeSha256":  "825e6dbcea4af00da27a02d07893052292b9a946d79124c92a7af605131d1c33",
+    "exeSize":  36321280,
+    "signature":  "33317ab180a9e6321320ee31b263f801fc9e0e45807b709314a8091983f20b410f1609a86dd0153883eb41b698c9fa41b42a8e4f64d4bbdc06162210b50d8d81"
 }
