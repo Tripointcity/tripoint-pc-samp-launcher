@@ -1,13 +1,13 @@
 {
-    "version":  "0.0.0.13",
-    "build":  13,
-    "url":  "https://github.com/Tripointcity/tripoint-pc-samp-launcher/releases/download/client-v0.0.0.13/Tripoint-City-Setup.exe",
-    "zipUrl":  "https://github.com/Tripointcity/tripoint-pc-samp-launcher/releases/download/client-v0.0.0.13/Tripoint-City.zip",
-    "sha256":  "2d446a3c1105ada4a8ac119fca29e5025a06cc1d25ab17f2cec9c8c5ac633c8e",
-    "zipSha256":  "12b97b625b070939ddf9d8fcb3df4fd0682465b218b801942b7b4b189314c2ee",
-    "notes":  "FPS lebih stabil, terutama di HP: warna layar lebih ringan, resolusi dunia menyesuaikan saat GPU berat, loading menunggu lancar",
+    "version":  "0.0.0.14",
+    "build":  14,
+    "url":  "https://github.com/Tripointcity/tripoint-pc-samp-launcher/releases/download/client-v0.0.0.14/Tripoint-City-Setup.exe",
+    "zipUrl":  "https://github.com/Tripointcity/tripoint-pc-samp-launcher/releases/download/client-v0.0.0.14/Tripoint-City.zip",
+    "sha256":  "c7d947212205a6720cb10b439fbe736938d66752d7bffed1920181a7d04249d4",
+    "zipSha256":  "25644863926a590351f4fc83af76350c710f609e89f95ce3f308fe8561a0e1a3",
+    "notes":  "FPS HP lebih stabil: peta jauh lebih ringan, macet saat baru masuk kota dikurangi, thread game dipakai di core cepat",
     "force":  true,
-    "exeSha256":  "825e6dbcea4af00da27a02d07893052292b9a946d79124c92a7af605131d1c33",
-    "exeSize":  36321280,
-    "signature":  "33317ab180a9e6321320ee31b263f801fc9e0e45807b709314a8091983f20b410f1609a86dd0153883eb41b698c9fa41b42a8e4f64d4bbdc06162210b50d8d81"
+    "exeSha256":  "c2fdd912c525b3fa5e8496d79d98e64c0478556a35827decba058e040bdb7108",
+    "exeSize":  36337664,
+    "signature":  "b87fedf50c34f6141d577e666be61cd1caf016361143a9aac98e987b2e5ed919efd1e19a49170c3f71edfe16d20d567062ec417aeca95ee6e32a8c6301a92184"
 }
